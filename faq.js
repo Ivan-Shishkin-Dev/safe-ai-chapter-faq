@@ -1,7 +1,8 @@
 // All the questions and answers on the site live here.
 // To add one, copy an entry and edit it. Fields:
 //   c: category heading
-//   v: verdict: "yes", "no", "ask" (ask first), "must" (required) or "info"
+//   v: verdict: "yes", "no", "ask" (ask first), "must" (required), "info",
+//      or "unknown" (the guidance doesn't answer it yet)
 //   q: the question
 //   a: the answer
 //   k: extra search words people might type (synonyms, slang)
@@ -82,7 +83,7 @@ const FAQ = [
   {
     c: "Money and resources",
     v: "no",
-    q: "Do chapter leads or volunteers get paid?",
+    q: "Do chapter leads or volunteers get paid or get a stipend?",
     a: "No. There are no stipends for chapter work. Kairos does cover travel and reasonable food for events.",
     k: "stipend salary paid pay compensation wage money hourly"
   },
@@ -271,6 +272,278 @@ const FAQ = [
     q: "Why does Kairos need a record of every meeting and call?",
     a: "Kairos has to report what it spends on lobbying, so it needs a short record of every meeting and call with an office.",
     k: "why report record lobbying disclosure paperwork track"
+  },
+  {
+    c: "Reporting",
+    v: "must",
+    q: "Do I need to report phone calls, emails and letters too?",
+    a: "Yes. Kairos asks to know every time you contact an office as a chapter volunteer. Meetings and scheduled calls get a short record through the link your lead sends. For a call-in or letter drive, a rough count of who took part is enough.",
+    k: "email letter phone call log every time individual record report contact each"
+  },
+
+  // Entries below are grouped on the page by their "c" value, not by position.
+  // ------------------------------------------------------- basics, continued
+  {
+    c: "The basics",
+    v: "unknown",
+    q: "Can one person lead both the AI safety group and the chapter?",
+    a: "The current guidance doesn't say. Group members are welcome to join the chapter, but it doesn't address holding a leadership role in both. Ask Kairos at hi@forsafeai.org before you take on both.",
+    k: "president organizer both roles same person dual lead leader officer board pathfinder fellow"
+  },
+  {
+    c: "The basics",
+    v: "ask",
+    q: "Can my AI safety group co-host or co-sponsor a chapter event?",
+    a: "Ask first, and assume the group can't contribute anything. Chapter work can't use the group's funds, cards, rooms, supplies, platforms or mailing lists, and the chapter has to be clearly its own thing. The guidance doesn't mention co-hosting by name.",
+    k: "cohost co-host cosponsor joint event together collaborate partner collab banner club fair shared"
+  },
+  {
+    c: "The basics",
+    v: "unknown",
+    q: "Can my AI safety group discuss the bills or AI policy at its own meetings?",
+    a: "The current guidance doesn't draw this line. It says the group can't lobby, and that you can talk about the chapter at group meetings. It doesn't say where discussing a bill ends and lobbying begins. Ask Kairos before running a group session on the bills, and keep calls to action in the chapter.",
+    k: "club pathfinder educational reading group policy discussion legislation teach session workshop governance"
+  },
+  {
+    c: "The basics",
+    v: "unknown",
+    q: "Can my AI safety group host a legislator or staffer as a speaker?",
+    a: "The current guidance doesn't cover this for the group. It only suggests inviting a legislator to a chapter event. Since the group can't lobby, ask Kairos before the group invites an elected official.",
+    k: "club pathfinder invite speaker politician senator assemblymember guest panel elected official"
+  },
+  {
+    c: "The basics",
+    v: "no",
+    q: "Can my AI safety group's official account share or repost chapter posts?",
+    a: "No. Keep chapter posts and calls to action off your Pathfinder group's official channels.",
+    k: "repost retweet share story instagram club account linkedin newsletter promote cross-post crosspost"
+  },
+
+  // -------------------------------------------------------- money, continued
+  {
+    c: "Money and resources",
+    v: "unknown",
+    q: "How do I get reimbursed for chapter expenses?",
+    a: "The current guidance says Kairos covers travel and reasonable food for events, but it doesn't describe the process, the limits or what receipts you need. Ask your chapter lead before you spend, and keep your receipts.",
+    k: "reimbursement reimbursed receipt expense claim form process pay back refund how long limit submit"
+  },
+  {
+    c: "Money and resources",
+    v: "ask",
+    q: "Will Kairos cover stamps, printing or other supplies?",
+    a: "Ask before you buy. The guidance only lists travel and reasonable food for events. It doesn't mention stamps, envelopes, printing or other supplies.",
+    k: "stamp envelope postcard print printing flyer poster one-pager materials sticker merch cost buy pay reimburse"
+  },
+  {
+    c: "Money and resources",
+    v: "ask",
+    q: "Can I spend my own money, fundraise or accept donations for the chapter?",
+    a: "Ask first. The guidance says chapter work uses only Kairos's money. It doesn't say anything about personal spending, fundraising or donations.",
+    k: "donate donation fundraiser fundraising venmo gofundme sponsor own pocket personal student government grant outside funding"
+  },
+  {
+    c: "Money and resources",
+    v: "no",
+    q: "Can my AI safety group pay for chapter members' travel to Sacramento or a district office?",
+    a: "No. That's chapter work, so it can't come from Pathfinder funds. Kairos covers travel for chapter events.",
+    k: "gas train uber bus mileage trip capitol drive club pathfinder"
+  },
+  {
+    c: "Money and resources",
+    v: "unknown",
+    q: "Can we serve alcohol at a chapter event?",
+    a: "The current guidance doesn't say. Kairos covers reasonable food for events. Ask your chapter lead before planning anything with alcohol.",
+    k: "beer wine drinks bar party social happy hour"
+  },
+  {
+    c: "Money and resources",
+    v: "unknown",
+    q: "Pathfinder pays me for organizing my group. Can I do chapter work during that time?",
+    a: "The current guidance doesn't say. Pathfinder money can't fund chapter work, so ask Kairos how to keep your stipend time and your chapter time separate.",
+    k: "grad student graduate stipend paid organizer hours fellowship fellow mentor"
+  },
+
+  // ------------------------------------------------- representing, continued
+  {
+    c: "How you represent yourself",
+    v: "yes",
+    q: "Can I say which school I go to and what I study?",
+    a: "Yes. Share where you go to school and what you study, and mention any other ties to the legislator's district. Just don't name your AI safety club.",
+    k: "university attend college major degree computer science credentials background mention name"
+  },
+  {
+    c: "How you represent yourself",
+    v: "unknown",
+    q: "Can I say the chapter is part of my university, use its logo, or register as a student organization?",
+    a: "The current guidance doesn't say. You can say you're a student there. For anything that implies the university backs the chapter, or for registering it as an official student organization, check your school's rules and ask Kairos.",
+    k: "logo branding official registered rso campus recognition affiliated endorsed charter student government org"
+  },
+  {
+    c: "How you represent yourself",
+    v: "unknown",
+    q: "Can I talk to journalists or give an interview about the chapter?",
+    a: "The current guidance doesn't cover press. Speaking in the chapter's name needs your lead's approval, so check with your lead and Kairos before talking to a reporter as a chapter volunteer. In your own name you can say what you like.",
+    k: "press media reporter journalist interview newspaper quote podcast news student paper"
+  },
+  {
+    c: "How you represent yourself",
+    v: "info",
+    q: "What should I do if I already broke one of these rules?",
+    a: "The guidance doesn't spell this out. Tell your chapter lead or Kairos as soon as you notice, so they can sort it out.",
+    k: "mistake accident messed up already did wrong violated oops sorry trouble accidentally used club funds group name money by mistake"
+  },
+
+  // --------------------------------------------- what you can say, continued
+  {
+    c: "What you can say",
+    v: "yes",
+    q: "Can I use my own words instead of the talking points?",
+    a: "Yes. You don't need to say exactly what Kairos says, and a personal message lands better than a copied script. What has to stay fixed is the policy ask: don't improvise on what you're asking the office to do.",
+    k: "script follow stick talking points wording personal story pitch verbatim paraphrase read"
+  },
+  {
+    c: "What you can say",
+    v: "yes",
+    q: "Can I contact legislators who don't represent me, or the Governor's office?",
+    a: "Yes. Your own Assemblymember and State Senator matter most, but chapters also contact legislative leaders, committee chairs, nearby districts' legislators and the Governor's office.",
+    k: "other district out of district not my representative governor leadership speaker committee chair different email call write"
+  },
+  {
+    c: "What you can say",
+    v: "ask",
+    q: "Can I testify at a hearing, or organize a rally or protest, as the chapter?",
+    a: "Ask first. The guidance doesn't mention either. Anything in the chapter's name needs your lead's approval, and anything that asks the public to act needs Kairos to confirm it's allowed.",
+    k: "testify testimony hearing public comment rally protest demonstration march walkout"
+  },
+  {
+    c: "What you can say",
+    v: "yes",
+    q: "Can I do chapter work from home over winter break?",
+    a: "Yes. If you'll be home in California, look up your home district's legislators too. The same rules apply: tell your lead before any meeting or scheduled call.",
+    k: "break winter holiday home district hometown remote vacation"
+  },
+  {
+    c: "What you can say",
+    v: "yes",
+    q: "Can I bring other people to a meeting with an office?",
+    a: "Yes. A small group of 2 to 4 is recommended. Tell your lead who's going, and make sure everyone taking part as a chapter volunteer has signed up through the join link.",
+    k: "friends group together alone solo how many people attend bring"
+  },
+  {
+    c: "What you can say",
+    v: "yes",
+    q: "Can I leave a handout with the office?",
+    a: "Yes. Leaving a printed one-pager is recommended. Don't leave anything of value.",
+    k: "one-pager leave-behind flyer handout paper printout document brochure"
+  },
+  {
+    c: "What you can say",
+    v: "yes",
+    q: "Can I share what an office told me with other volunteers?",
+    a: "Yes. Post what you learn in your chapter chat, like which offices were friendly and who covers AI, so others can build on it. Keep it in chapter channels, not your AI safety group's.",
+    k: "notes takeaways share information debrief chat tell others learned"
+  },
+
+  // ---------------------------------------------- public outreach, continued
+  {
+    c: "Posting and public outreach",
+    v: "no",
+    q: "Can I copy Encode's post templates word for word?",
+    a: "No. Work from them, but write the post in your own words.",
+    k: "template copy paste encode social verbatim caption"
+  },
+  {
+    c: "Posting and public outreach",
+    v: "yes",
+    q: "Can the chapter join events run by other organizations, like a mass call-in?",
+    a: "Yes. Chapters can join coalition events such as mass calls.",
+    k: "coalition partner organization day of action joint other groups call-in"
+  },
+  {
+    c: "Posting and public outreach",
+    v: "info",
+    q: "What kinds of events can a chapter run?",
+    a: "Intro meetings, call-ins and letter-writing nights are the standard ones. The chapter lead recruits volunteers and runs the events.",
+    k: "event ideas letter writing night call-in intro meeting host organize activities"
+  },
+  {
+    c: "Posting and public outreach",
+    v: "ask",
+    q: "Can the chapter invite a legislator to speak at a chapter event?",
+    a: "It's a suggested idea, but it's an action in the chapter's name, so get your lead's approval first. The nothing-of-value rule still applies to officials and staff at your event.",
+    k: "invite legislator speaker host guest senator assemblymember town hall"
+  },
+  {
+    c: "Posting and public outreach",
+    v: "ask",
+    q: "Can I put up flyers or run a table for the chapter?",
+    a: "Flyers and tabling in the chapter's name need your lead's approval. If they ask the public to contact legislators, your lead also needs to check with Kairos first.",
+    k: "flyer poster tabling booth quad chalk sign campus advertise"
+  },
+  {
+    c: "Posting and public outreach",
+    v: "ask",
+    q: "Can I create a social media account or group chat for the chapter?",
+    a: "Check with your lead first, since it acts in the chapter's name. Chapter accounts can post about the bills. Keep them separate from your AI safety group's accounts.",
+    k: "create make new instagram twitter x page signal discord whatsapp groupme"
+  },
+
+  // ------------------------------------------------------ joining, continued
+  {
+    c: "Joining and starting a chapter",
+    v: "unknown",
+    q: "Can international students or non-citizens volunteer?",
+    a: "The current guidance doesn't say. It defines being \"in or from California\" as being able to register to vote there, which may not fit you. Ask Kairos at hi@forsafeai.org.",
+    k: "international visa f1 f-1 noncitizen non-citizen citizen citizenship green card immigrant foreign daca"
+  },
+  {
+    c: "Joining and starting a chapter",
+    v: "unknown",
+    q: "Can non-students join, like alumni, faculty or community members?",
+    a: "The current guidance doesn't say. It describes chapters as campus teams of student volunteers. Ask Kairos.",
+    k: "alumni alum graduated faculty professor staff community member parent non-student nonstudent"
+  },
+  {
+    c: "Joining and starting a chapter",
+    v: "yes",
+    q: "I go to school in California but I'm from another state. Can I take part?",
+    a: "Yes. Attending a California university counts as being in California. If you're registered to vote in another state, you can update your registration to California.",
+    k: "out of state student attend california university registered elsewhere home state"
+  },
+  {
+    c: "Joining and starting a chapter",
+    v: "info",
+    q: "I'm from California but go to school in another state. What can I do?",
+    a: "You count as from California, so your home district's legislators are yours to contact. Chapters can't be formed at schools outside California yet, so email hi@forsafeai.org to ask how to plug in.",
+    k: "home california out of state school college elsewhere hometown away"
+  },
+  {
+    c: "Joining and starting a chapter",
+    v: "info",
+    q: "Do I have to be registered to vote?",
+    a: "You qualify if you are or could be registered to vote in California, so being eligible is what counts. If you're registered in another state but live or study in California, you can update your registration.",
+    k: "voter registration register vote registered eligible"
+  },
+  {
+    c: "Joining and starting a chapter",
+    v: "info",
+    q: "What support do chapter leads get from Kairos?",
+    a: "Guidance on what to ask for and when, talking points, travel and reasonable food for events, a group chat and weekly sync for chapter leads, and advice by email at hi@forsafeai.org.",
+    k: "help support resources training sync chat signal advice mentorship"
+  },
+  {
+    c: "Joining and starting a chapter",
+    v: "unknown",
+    q: "Do I need to register as a lobbyist?",
+    a: "The current guidance doesn't address this. It says the join form designates your work as volunteer advocacy under Kairos, and that Kairos reports its own lobbying spending. If you're worried, ask Kairos.",
+    k: "lobbyist registration legal law fppc illegal liability liable"
+  },
+  {
+    c: "Joining and starting a chapter",
+    v: "info",
+    q: "Who do I ask if my question isn't here?",
+    a: "Your chapter lead first. For anything they can't answer, email Kairos at hi@forsafeai.org.",
+    k: "contact help question who ask email support unsure"
   }
 ];
 

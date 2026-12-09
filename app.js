@@ -6,7 +6,7 @@
     ("a an the i im ive me my mine we our us you your can could may might should would will " +
       "do does did done is are am be been was to of for in on at with and or if it its this that " +
       "these those as by from about what whats how when who which there any some so just get got " +
-      "have has had need want allowed ok okay still also then than not no yes")
+      "have has had need want allowed ok okay still also then than not no yes they them their will")
       .split(" ")
   );
 
@@ -91,6 +91,7 @@
     ask: "Ask first",
     must: "Required",
     info: "Good to know",
+    unknown: "Not covered",
   };
 
   function card(entry, open) {
